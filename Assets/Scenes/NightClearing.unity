@@ -119,6 +119,63 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &53528103
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.21
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.9150335
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.1188345
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6935924
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.69359255
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.13758458
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.13758457
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 22.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_Name
+      value: StargazerFigure (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,6 +474,63 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1001 &435755581
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.32
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.9150336
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.8979006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.24027707
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.24027714
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6650316
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.6650315
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 140.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_Name
+      value: StargazerFigure (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
 --- !u!1 &463734665
 GameObject:
   m_ObjectHideFlags: 0
@@ -963,6 +1077,63 @@ MonoBehaviour:
   - {r: 0.55, g: 1, b: 0.75, a: 1}
   emissionIntensity: 2.5
   pulseMultiplier: 1.35
+--- !u!1001 &1402829865
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.664
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.915033
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.4126675
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.27240056
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.27240056
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.652532
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.6525319
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -134.684
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_Name
+      value: StargazerFigure (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
 --- !u!1 &1405146921
 GameObject:
   m_ObjectHideFlags: 0
@@ -1225,6 +1396,63 @@ MonoBehaviour:
   - {r: 0.55, g: 1, b: 0.75, a: 1}
   emissionIntensity: 2.5
   pulseMultiplier: 1.35
+--- !u!1001 &1481423023
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.7586331
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.58
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.67886513
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.6788652
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.1978437
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.19784367
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -32.496
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
+      propertyPath: m_Name
+      value: StargazerFigure
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d568d64715e7cb544b1cc348f6d2b0c3, type: 3}
 --- !u!1 &1630861049
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,3 +1595,7 @@ SceneRoots:
   - {fileID: 1630861050}
   - {fileID: 857421925}
   - {fileID: 1405146925}
+  - {fileID: 1481423023}
+  - {fileID: 1402829865}
+  - {fileID: 435755581}
+  - {fileID: 53528103}
